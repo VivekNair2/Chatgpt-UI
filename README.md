@@ -13,7 +13,7 @@ Chatgpt interface built with React and Material-UI by Vivek Nair.
 
 1. Unzip the zip file and move into folder
 ```bash
-git clone 
+git clone https://github.com/VivekNair2/Chatgpt-UI.git
 cd vivek-chatgpt-frontend
 ```
 
